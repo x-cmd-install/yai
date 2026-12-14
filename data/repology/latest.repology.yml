@@ -1,3 +1,25 @@
+- repo: nix_stable_25_05
+  srcname: yai
+  visiblename: yai
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: Your AI powered terminal assistant
+  maintainers:
+    - incense.stitch_0w@icloud.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: yai
+  visiblename: yai
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: Your AI powered terminal assistant
+  maintainers:
+    - incense.stitch_0w@icloud.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: yai
   binname: yai
@@ -44,29 +66,18 @@
     - incense.stitch_0w@icloud.com
   licenses:
     - MIT
-- repo: nix_stable_25_05
-  srcname: yai
-  visiblename: yai
-  version: 0.6.0
-  origversion: null
-  status: newest
-  summary: Your AI powered terminal assistant
-  maintainers:
-    - incense.stitch_0w@icloud.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: yai
-  visiblename: yai
-  version: 0.6.0
-  origversion: null
-  status: newest
-  summary: Your AI powered terminal assistant
-  maintainers:
-    - incense.stitch_0w@icloud.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
+  srcname: yai
+  visiblename: yai
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: Your AI powered terminal assistant
+  maintainers:
+    - incense.stitch_0w@icloud.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: yai
   visiblename: yai
   version: 0.6.0
